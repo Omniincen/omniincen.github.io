@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://omniincen.github.io/sitemap.xml
